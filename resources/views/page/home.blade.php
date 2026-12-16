@@ -37,11 +37,6 @@
                     <p class="text-muted mb-0">Masih Parkir</p>
                 </div></div>
             </div>
-            <div class="col-md-4">
-                <div class="card border-0 shadow-sm h-100"><div class="card-body">
-                    <h2 class="fw-bold text-success">{{ $sudahKeluar ?? 0 }}</h2>
-                    <p class="text-muted mb-0">Sudah Keluar</p>
-                </div></div>
             </div>
         </div>
     </div>
