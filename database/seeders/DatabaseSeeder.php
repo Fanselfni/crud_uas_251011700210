@@ -15,13 +15,20 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // User::factory(10)->create();
+        // Akun admin untuk login ke halaman data entri
+        // Username : admin
+        // Password : admin123  (otomatis di-hash oleh cast 'hashed' di model User)
+        User::updateOrCreate(
+            ['username' => 'admin'],
+            [
+                'name'     => 'Administrator',
+                'email'    => 'admin@example.com',
+                'password' => 'admin123',
+            ]
+        );
 
-        //User::factory()->create([
-        //    'name' => 'Test User',
-        //    'email' => 'test@example.com',
-        //]);
-        $this->call([ParkirSeeder::class,]);
+        $this->call([
+            ParkirSeeder::class,
+        ]);
     }
-
 }

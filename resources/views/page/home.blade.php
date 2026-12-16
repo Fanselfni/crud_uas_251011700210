@@ -15,7 +15,7 @@
                 <a href="{{ route('parkir.index') }}" class="btn btn-primary btn-lg me-2">Lihat Data Parkir</a>
             </div>
             <div class="col-lg-6 text-center">
-                <img src="#" alt="Parkir" class="img-fluid rounded-4 shadow">
+                <img src="img/park.jpg" alt="Parkir" class="img-fluid rounded-4 shadow">
             </div>
         </div>
     </div>
@@ -59,7 +59,7 @@
             @foreach ($terbaru as $parkir)
             <div class="col-md-4">
                 <div class="card h-100 shadow-sm border-0">
-                    <img src="{{ $parkir->gambar ? asset('storage/' . $parkir->gambar) : 'https://placehold.co/600x400?text=No+Image' }}"
+                    <img src="{{ $parkir->gambar ? asset('images/' . $parkir->gambar) : 'https://placehold.co/600x400?text=No+Image' }}"
                         class="card-img-top" alt="{{ $parkir->nomor_plat }}" style="height: 180px; object-fit: cover;">
                     <div class="card-body">
                         <h5 class="card-title fw-bold">{{ $parkir->nomor_plat }}</h5>
