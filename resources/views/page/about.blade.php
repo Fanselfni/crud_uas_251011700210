@@ -23,14 +23,6 @@
             </p>
         </div>
     </div>
-
-    <h4 class="fw-bold text-center mb-4">Teknologi yang Digunakan</h4>
-    <div class="row g-3 text-center mb-5">
-        @foreach (['Laravel 12', 'MySQL', 'Bootstrap 5', 'jQuery & DataTables'] as $tech)
-            <div class="col-6 col-md-3">
-                <div class="card border-0 shadow-sm"><div class="card-body fw-semibold">{{ $tech }}</div></div>
-            </div>
-        @endforeach
     </div>
 </div>
 @endsection
