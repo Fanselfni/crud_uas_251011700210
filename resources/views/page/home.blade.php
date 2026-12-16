@@ -21,27 +21,6 @@
     </div>
 </section>
 
-{{-- Statistik (opsional: kirim $total, $masihParkir, $sudahKeluar dari controller) --}}
-<section class="py-5">
-    <div class="container">
-        <div class="row g-4 text-center">
-            <div class="col-md-4">
-                <div class="card border-0 shadow-sm h-100"><div class="card-body">
-                    <h2 class="fw-bold text-primary">{{ $total ?? 0 }}</h2>
-                    <p class="text-muted mb-0">Total Kendaraan Tercatat</p>
-                </div></div>
-            </div>
-            <div class="col-md-4">
-                <div class="card border-0 shadow-sm h-100"><div class="card-body">
-                    <h2 class="fw-bold text-warning">{{ $masihParkir ?? 0 }}</h2>
-                    <p class="text-muted mb-0">Masih Parkir</p>
-                </div></div>
-            </div>
-            </div>
-        </div>
-    </div>
-</section>
-
 {{-- Parkir terbaru (opsional: kirim $terbaru dari controller) --}}
 @if (isset($terbaru) && $terbaru->count())
 <section class="pb-5">
