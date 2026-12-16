@@ -52,10 +52,13 @@
                         <input type="password" class="form-control" id="password" name="password" required>
                     </div>
                     <button type="submit" class="btn btn-primary w-100 py-2 fw-bold">Login</button>
+                    <div class="text-center mt-3 text-muted">
+                        <p> usr : admin | pwd : admin123 </p>
+                    </div>
                 </form>
 
-                <div class="text-center mt-4 pt-3 border-top">
-                    <a href="{{ route('home') }}" class="text-decoration-none">&larr; Kembali ke Website</a>
+                <div class="text-center mt-4 pt-3 border-top text-dark">
+                    <a href="{{ route('home') }}" class="text-decoration-none text-dark">&larr; Kembali ke Website</a>
                 </div>
             </div>
         </div>
